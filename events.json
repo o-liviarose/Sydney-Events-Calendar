@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T22:24:10.352816+00:00",
+ "updated": "2026-11-29T22:29:45.994159+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 246,
+   "count": 243,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 17,
+   "count": 16,
    "warning": null,
    "error": null
   },
@@ -24,19 +24,6 @@
  },
  "events": [
   {
-   "k": "food",
-   "n": "Head On Photo Festival: Australian Baroque Table",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-11-24",
-   "en": "2026-11-29",
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/head-photo-festival-australian-baroque-table",
-   "src": "inner_west"
-  },
-  {
    "k": "fest",
    "n": "Inclusion Festival",
    "a": "Inner West",
@@ -48,58 +35,6 @@
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
    "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "Lost Sundays - November 29 ft. Morgan Seatree, Milion & NewTone",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-11-29",
-   "en": 0,
-   "t": "4pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/lost-sundays-november-29-ft-morgan-seatree-milion-newtone/201534",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "comedy",
-   "n": "Carl Barron: Just Wondering Why",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-11-29",
-   "en": 0,
-   "t": "5pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/carl-barron-just-wondering-why-sydney-29-11-2026/event/13006373871D5C41",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Ausify Presents Pub Choir's Ultimate PDA, ft. AYO",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Sydney Opera House - Forecourt",
-   "st": "2026-11-29",
-   "en": 0,
-   "t": "6pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/ausify-presents-pub-choirs-ultimate-pda-sydney-29-11-2026/event/1300655AEAD69B7D",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-11-29",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-29-11-2026/event/2500651AE02F5E5A",
-   "src": "ticketmaster"
   },
   {
    "k": "music",
@@ -2231,6 +2166,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/jack-kays/200706",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Jimmy Barnes Behind the Songs Tour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Sydney Opera House - Concert Hall",
+   "st": "2027-01-27",
+   "en": 0,
+   "t": "8pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/jimmy-barnes-behind-the-songs-tour-sydney-27-01-2027/event/1300657AED09F8C2",
    "src": "ticketmaster"
   },
   {

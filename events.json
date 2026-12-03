@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:36:21.597258+00:00",
+ "updated": "2026-12-03T17:53:14.544285+00:00",
  "sources": {
   "ticketmaster": {
    "count": 247,
@@ -7,12 +7,12 @@
    "error": null
   },
   "inner_west": {
-   "count": 18,
+   "count": 16,
    "warning": null,
    "error": null
   },
   "northern_beaches": {
-   "count": 9,
+   "count": 8,
    "warning": "failed, showing older listings",
    "error": "404 Client Error: Not Found for url: https://www.northernbeaches.nsw.gov.au/things-to-do/whats/event-calendar"
   },
@@ -35,97 +35,6 @@
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
    "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "DMA'S",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Sydney Opera House - Forecourt",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "6pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/dmas-sydney-03-12-2026/event/13006495D8BB76D3",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "ivy Thursdays - 3rd December",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-3rd-december/202691",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-03-12-2026/event/2500651AE1765F1D",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Shut Up and Write!",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/shut-and-write",
-   "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "Disability Pride flag-raising and community celebration",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/disability-pride-flag-raising-and-community-celebration",
-   "src": "inner_west"
-  },
-  {
-   "k": "fest",
-   "n": "ReelOzlnd! Australian and Indonesian Short Film Festival Screening",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/reelozlnd-australian-and-indonesian-short-film-festival-screening",
-   "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "Christmas Choral Concert 2026",
-   "a": "Northern Beaches",
-   "s": "Northern Beaches",
-   "v": "See listing",
-   "st": "2026-12-03",
-   "en": 0,
-   "t": "5pm\u20138pm",
-   "x": "",
-   "u": "https://www.northernbeaches.nsw.gov.au/things-to-do/whats-on/christmas-choral-concert-2026",
-   "src": "northern_beaches"
   },
   {
    "k": "music",
@@ -414,19 +323,6 @@
    "src": "ticketmaster"
   },
   {
-   "k": "fest",
-   "n": "Revolutionary Dreaming",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-06",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/revolutionary-dreaming",
-   "src": "inner_west"
-  },
-  {
    "k": "market",
    "n": "Bags to Riches",
    "a": "Northern Beaches",
@@ -662,6 +558,19 @@
   },
   {
    "k": "fest",
+   "n": "Shut Up and Write!",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2026-12-10",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/shut-and-write",
+   "src": "inner_west"
+  },
+  {
+   "k": "fest",
    "n": "Lifeline Book Fair - Brookvale",
    "a": "Northern Beaches",
    "s": "Northern Beaches",
@@ -883,7 +792,7 @@
   },
   {
    "k": "music",
-   "n": "Chinese Laundry Invites IN2POL B2B JAMES PEPPER [ALL NIGHT LONG] + MORE TBA",
+   "n": "Chinese Laundry Invites CALEB JACKSON & FRIENDS [AFTERPARTY] + IN2POL B2B JAMES PEPPER [ALL NIGHT LONG]",
    "a": "City",
    "s": "Sydney",
    "v": "Chinese Laundry",
@@ -891,7 +800,7 @@
    "en": 0,
    "t": "9pm",
    "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-in2pol-b2b-james-pepper-all-night-long-more-tba/202643",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-caleb-jackson-friends-afterparty-in2pol-b2b-james-pepper-all-night-long-/202643",
    "src": "ticketmaster"
   },
   {
@@ -1125,7 +1034,7 @@
    "en": 0,
    "t": "See listing",
    "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/marrickville-comedy-club-we-three-0",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/marrickville-comedy-club-we-three",
    "src": "inner_west"
   },
   {
@@ -3274,6 +3183,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "music",
+   "n": "SoSo \u2014 The Victory Lap Tour | SYDNEY",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Lansdowne Hotel",
+   "st": "2027-03-13",
+   "en": 0,
+   "t": "7pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/soso-the-victory-lap-tour-sydney/202764",
+   "src": "ticketmaster"
+  },
+  {
    "k": "theatre",
    "n": "La Boheme",
    "a": "City",
@@ -3570,6 +3492,32 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-01-04-2027/event/1300653ED580B85C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "fest",
+   "n": "Gabrielle Bernstein - Time To Trust",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Sydney Town Hall",
+   "st": "2027-04-02",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/gabrielle-bernstein-time-to-trust-sydney-02-04-2027/event/13006572BED8A65C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-02",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-02-04-2027/event/1300653ED72DBA36",
    "src": "ticketmaster"
   }
  ]

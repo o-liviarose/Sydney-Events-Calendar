@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T17:53:14.544285+00:00",
+ "updated": "2026-12-04T23:00:19.633494+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 247,
+   "count": 245,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 16,
+   "count": 18,
    "warning": null,
    "error": null
   },
@@ -35,84 +35,6 @@
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
    "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "Wolf Alice | Australian Tour 2026",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Sydney Opera House - Forecourt",
-   "st": "2026-12-04",
-   "en": 0,
-   "t": "6pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "MEMPHIS LK | \"Are You Holding On?\" Tour",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Metro Theatre",
-   "st": "2026-12-04",
-   "en": 0,
-   "t": "8pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/memphis-lk-are-you-holding-on-tour/201461",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Chinese Laundry Invites HOUSE PLANT [4TH BIRTHDAY] FT. BIBI SECK [BE] + DINA [DE] + AURAMATIC [UK]",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Chinese Laundry",
-   "st": "2026-12-04",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-house-plant-4th-birthday-ft-bibi-seck-be-dina-de-auramatic-uk-/202626",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "FRI 04 DEC - WAO 5TH BDAY @ WAO SUPERCLUB",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-04",
-   "en": 0,
-   "t": "9:30pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/fri-04-dec-wao-5th-bday-wao-superclub/202746",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-04",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-04-12-2026/event/2500651AE1775F1F",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "food",
-   "n": "Twilight Food Fair",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-04",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/830/twilight-food-fair",
-   "src": "north_sydney"
   },
   {
    "k": "music",
@@ -321,6 +243,19 @@
    "x": "",
    "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-06-12-2026/event/2500651AE1775F27",
    "src": "ticketmaster"
+  },
+  {
+   "k": "fest",
+   "n": "Revolutionary Dreaming",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2026-12-06",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/revolutionary-dreaming",
+   "src": "inner_west"
   },
   {
    "k": "market",
@@ -724,6 +659,19 @@
    "x": "",
    "u": "https://www.northernbeaches.nsw.gov.au/things-to-do/whats-on/christmas-beach-2026",
    "src": "northern_beaches"
+  },
+  {
+   "k": "food",
+   "n": "Twilight Food Fair",
+   "a": "North Shore",
+   "s": "North Sydney",
+   "v": "See listing",
+   "st": "2026-12-11",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.northsydney.nsw.gov.au/events/event/830/twilight-food-fair",
+   "src": "north_sydney"
   },
   {
    "k": "music",
@@ -2105,6 +2053,19 @@
   },
   {
    "k": "music",
+   "n": "CHARLI LUCAS",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Lansdowne Hotel",
+   "st": "2027-01-30",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/charli-lucas/203285",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "Andre Soueid presents the 11:11 Tour - Ivy Sydney",
    "a": "City",
    "s": "Sydney",
@@ -2557,6 +2518,19 @@
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/violet-grohl/201684",
    "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Music Together: Free playgroup",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2027-02-17",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/music-together-free-playgroup-0",
+   "src": "inner_west"
   },
   {
    "k": "theatre",
@@ -3248,6 +3222,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "music",
+   "n": "CamrinWatsin [IRL] | 2027 St Paddy's Party",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Oxford Art Factory",
+   "st": "2027-03-17",
+   "en": 0,
+   "t": "8pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/camrinwatsin-irl-2027-st-paddy-s-party/203107",
+   "src": "ticketmaster"
+  },
+  {
    "k": "theatre",
    "n": "The Magic Flute",
    "a": "City",
@@ -3518,6 +3505,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-02-04-2027/event/1300653ED72DBA36",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-03",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-03-04-2027/event/1300653ED44CB761",
    "src": "ticketmaster"
   }
  ]

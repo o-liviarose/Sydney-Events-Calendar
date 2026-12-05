@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T23:00:19.633494+00:00",
+ "updated": "2026-12-05T22:37:28.843492+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 245,
+   "count": 238,
    "warning": null,
    "error": null
   },
@@ -12,7 +12,7 @@
    "error": null
   },
   "northern_beaches": {
-   "count": 8,
+   "count": 7,
    "warning": "failed, showing older listings",
    "error": "404 Client Error: Not Found for url: https://www.northernbeaches.nsw.gov.au/things-to-do/whats/event-calendar"
   },
@@ -35,162 +35,6 @@
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
    "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "Ministry of Sound Summer Dance Festival - Sydney",
-   "a": "City",
-   "s": "Sydney",
-   "v": "The Domain",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "2pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/ministry-of-sound-summer-dance-festival-sydney/189312",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Dizzee Rascal",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Sydney Opera House - Forecourt",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "6pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/dizzee-rascal-sydney-05-12-2026/event/130064DDA821316D",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Psychic Medium John Edward",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "7pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/psychic-medium-john-edward-sydney-05-12-2026/event/13006497DD3080E5",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "CUUHRAIG (USA)",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Metro Theatre",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "7:30pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/cuuhraig-usa-/201023",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Chinese Laundry Invites MEREL HELDERMAN [NL] + LEVOS [ALL NIGHT LONG]",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Chinese Laundry",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-merel-helderman-nl-levos-all-night-long-/202628",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "DIZZEE RASCAL + SPECIAL GUEST ARRDEE ",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/dizzee-rascal-special-guest-arrdee/201977",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "LF SYSTEM | SYDNEY",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "10pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/lf-system-sydney/197788",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-05-12-2026/event/2500651AE1775F25",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "The Shack Live Music Club",
-   "a": "Northern Beaches",
-   "s": "Northern Beaches",
-   "v": "See listing",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "7:30pm\u201311:30pm",
-   "x": "",
-   "u": "https://www.northernbeaches.nsw.gov.au/things-to-do/whats-on/shack-live-music-club",
-   "src": "northern_beaches"
-  },
-  {
-   "k": "market",
-   "n": "\u2018Behind the Scenes\u2019 Northside Produce Market Tours",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/610/-behind-the-scenes-northside-produce-market-tours",
-   "src": "north_sydney"
-  },
-  {
-   "k": "market",
-   "n": "Check In and Tune Up at Northside Produce Market",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/529/check-in-and-tune-up-at-northside-produce-market",
-   "src": "north_sydney"
-  },
-  {
-   "k": "market",
-   "n": "Northside Produce Market",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-05",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/66/northside-produce-market",
-   "src": "north_sydney"
   },
   {
    "k": "music",
@@ -1221,6 +1065,19 @@
   },
   {
    "k": "market",
+   "n": "Northside Produce Market",
+   "a": "North Shore",
+   "s": "North Sydney",
+   "v": "See listing",
+   "st": "2026-12-19",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.northsydney.nsw.gov.au/events/event/66/northside-produce-market",
+   "src": "north_sydney"
+  },
+  {
+   "k": "market",
    "n": "Rotary Crows Nest Market",
    "a": "North Shore",
    "s": "North Sydney",
@@ -1751,6 +1608,32 @@
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/one-hit-gustavo-ft-tobiahs/200369",
    "src": "ticketmaster"
+  },
+  {
+   "k": "market",
+   "n": "\u2018Behind the Scenes\u2019 Northside Produce Market Tours",
+   "a": "North Shore",
+   "s": "North Sydney",
+   "v": "See listing",
+   "st": "2027-01-16",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.northsydney.nsw.gov.au/events/event/610/-behind-the-scenes-northside-produce-market-tours",
+   "src": "north_sydney"
+  },
+  {
+   "k": "market",
+   "n": "Check In and Tune Up at Northside Produce Market",
+   "a": "North Shore",
+   "s": "North Sydney",
+   "v": "See listing",
+   "st": "2027-01-16",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.northsydney.nsw.gov.au/events/event/529/check-in-and-tune-up-at-northside-produce-market",
+   "src": "north_sydney"
   },
   {
    "k": "music",
@@ -3518,6 +3401,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-03-04-2027/event/1300653ED44CB761",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-04",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-04-04-2027/event/1300653ED4CDB7BB",
    "src": "ticketmaster"
   }
  ]

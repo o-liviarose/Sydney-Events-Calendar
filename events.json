@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-08T04:49:45.669797+00:00",
+ "updated": "2026-12-09T01:40:41.257830+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 237,
+   "count": 259,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 17,
+   "count": 16,
    "warning": null,
    "error": null
   },
   "northern_beaches": {
-   "count": 6,
+   "count": 5,
    "warning": "failed, showing older listings",
    "error": "404 Client Error: Not Found for url: https://www.northernbeaches.nsw.gov.au/things-to-do/whats/event-calendar"
   },
@@ -35,58 +35,6 @@
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
    "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "Suki Waterhouse",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Sydney Opera House - Forecourt",
-   "st": "2026-12-08",
-   "en": 0,
-   "t": "6pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/suki-waterhouse-sydney-08-12-2026/event/13006531E63291B6",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "LOCKED SHUT (USA) with special guests",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Lansdowne Hotel",
-   "st": "2026-12-08",
-   "en": 0,
-   "t": "7pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/locked-shut-usa-with-special-guests/199916",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-08",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-08-12-2026/event/2500651AE1785F2B",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "theatre",
-   "n": "The Outsiders",
-   "a": "Northern Beaches",
-   "s": "Northern Beaches",
-   "v": "See listing",
-   "st": "2026-12-08",
-   "en": 0,
-   "t": "6:30pm\u20138:45pm",
-   "x": "",
-   "u": "https://www.northernbeaches.nsw.gov.au/things-to-do/whats-on/outsiders",
-   "src": "northern_beaches"
   },
   {
    "k": "comedy",
@@ -126,19 +74,6 @@
    "x": "",
    "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-09-12-2026/event/2500651AE1785F2F",
    "src": "ticketmaster"
-  },
-  {
-   "k": "theatre",
-   "n": "Music Together: Free Playgroup",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-09",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/music-together-free-playgroup",
-   "src": "inner_west"
   },
   {
    "k": "theatre",
@@ -1298,6 +1233,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-06",
+   "en": 0,
+   "t": "6pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-06-01-2027/event/1300655BEC4AA438",
+   "src": "ticketmaster"
+  },
+  {
    "k": "fest",
    "n": "Palace of Dreams Guided Tours",
    "a": "City",
@@ -1308,6 +1256,19 @@
    "t": "10am",
    "x": "",
    "u": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-07-01-2027/event/13006563976871AF",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-07",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-07-01-2027/event/1300655C897034B4",
    "src": "ticketmaster"
   },
   {
@@ -1334,6 +1295,19 @@
    "t": "10am",
    "x": "",
    "u": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-08-01-2027/event/13006563976971B3",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-08",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-08-01-2027/event/1300655C8B30374D",
    "src": "ticketmaster"
   },
   {
@@ -1364,6 +1338,19 @@
   },
   {
    "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-09",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-09-01-2027/event/1300655C8CB038FE",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
    "n": "La Boheme",
    "a": "City",
    "s": "Sydney",
@@ -1373,6 +1360,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/la-boheme-sydney-09-01-2027/event/130065319C1E3AD2",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-10",
+   "en": 0,
+   "t": "11am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-10-01-2027/event/1300655C8CD43929",
    "src": "ticketmaster"
   },
   {
@@ -1403,6 +1403,19 @@
   },
   {
    "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-13",
+   "en": 0,
+   "t": "6pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-13-01-2027/event/1300655C89DB352E",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
    "n": "The Magic Flute",
    "a": "City",
    "s": "Sydney",
@@ -1412,6 +1425,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/the-magic-flute-sydney-13-01-2027/event/13006530C7D89591",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-14",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-14-01-2027/event/1300655C89F63558",
    "src": "ticketmaster"
   },
   {
@@ -1454,6 +1480,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-15",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-15-01-2027/event/1300655C8D023952",
+   "src": "ticketmaster"
+  },
+  {
    "k": "comedy",
    "n": "Matt Mathews: Not What I Ordered World Tour",
    "a": "City",
@@ -1464,6 +1503,19 @@
    "t": "7pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/matt-mathews-not-what-i-ordered-sydney-15-01-2027/event/130064AF96A94732",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-16",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-16-01-2027/event/1300655C8D323975",
    "src": "ticketmaster"
   },
   {
@@ -1545,6 +1597,19 @@
    "src": "north_sydney"
   },
   {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-17",
+   "en": 0,
+   "t": "11am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-17-01-2027/event/1300655C8D593995",
+   "src": "ticketmaster"
+  },
+  {
    "k": "music",
    "n": "LOWERTOWN",
    "a": "City",
@@ -1572,6 +1637,19 @@
   },
   {
    "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-20",
+   "en": 0,
+   "t": "6pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-20-01-2027/event/1300655C8A5235EF",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
    "n": "La Boheme",
    "a": "City",
    "s": "Sydney",
@@ -1581,6 +1659,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/la-boheme-sydney-20-01-2027/event/130065319C793B14",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-21",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-21-01-2027/event/1300655C8A763637",
    "src": "ticketmaster"
   },
   {
@@ -1623,6 +1714,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-22",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-22-01-2027/event/1300655C8D913A2F",
+   "src": "ticketmaster"
+  },
+  {
    "k": "music",
    "n": "Euphoria 2 | Sydney",
    "a": "City",
@@ -1659,6 +1763,19 @@
    "t": "11pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/daniel-allan-australian-tour-2027/200082",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-23",
+   "en": 0,
+   "t": "10:30am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-23-01-2027/event/1300655C8DF03A88",
    "src": "ticketmaster"
   },
   {
@@ -1711,6 +1828,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/the-magic-flute-sydney-23-01-2027/event/13006531B1B8588B",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "The Wind in the Willows",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Royal Botanic Garden Sydney",
+   "st": "2027-01-24",
+   "en": 0,
+   "t": "11am",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-24-01-2027/event/1300655C8E053AB0",
    "src": "ticketmaster"
   },
   {
@@ -3375,6 +3505,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-06-04-2027/event/1300653ED5D9B8B1",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-07",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-07-04-2027/event/1300653ED5EFB8C6",
    "src": "ticketmaster"
   }
  ]

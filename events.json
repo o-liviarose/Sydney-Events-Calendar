@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-12T08:02:54.464645+00:00",
+ "updated": "2026-12-13T06:15:53.458439+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 256,
+   "count": 249,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 12,
+   "count": 9,
    "warning": null,
    "error": null
   },
@@ -34,136 +34,6 @@
    "t": "See listing",
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
-   "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "The Amity Affliction",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Sydney Opera House - Forecourt",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "5:30pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/the-amity-affliction-sydney-12-12-2026/event/13006491CB0A8DAE",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Dappled Cities - Granddance 20th Anniversary Shows",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Lansdowne Hotel",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "7pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/dappled-cities-granddance-20th-anniversary-shows/200940",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "SOPHIA STEL",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "7pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/sophia-stel/199317",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "comedy",
-   "n": "Carl Barron: Just Wondering Why",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "8pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/carl-barron-just-wondering-why-sydney-12-12-2026/event/1300651FD08147B0",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Chinese Laundry Invites CALEB JACKSON & FRIENDS [AFTERPARTY] + IN2POL B2B JAMES PEPPER [ALL NIGHT LONG]",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Chinese Laundry",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-caleb-jackson-friends-afterparty-in2pol-b2b-james-pepper-all-night-long-/202643",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Defected Sydney 2026",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/defected-sydney-2026/198268",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "COTTO ALL NIGHT LONG",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "11pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/cotto-all-night-long/199945",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-12-12-2026/event/2500651AE17A5F35",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Filmable Festival",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/filmable-festival",
-   "src": "inner_west"
-  },
-  {
-   "k": "theatre",
-   "n": "Rising Stars: The Musical",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-12",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/rising-stars-musical",
    "src": "inner_west"
   },
   {
@@ -3453,6 +3323,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/the-sharp-live-loud-2027-/203179",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-11",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-11-04-2027/event/1300653ED4E3B7D9",
    "src": "ticketmaster"
   }
  ]

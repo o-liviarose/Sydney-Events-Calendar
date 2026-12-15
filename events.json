@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T06:06:54.340206+00:00",
+ "updated": "2026-12-15T12:29:00.392190+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 248,
+   "count": 249,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 10,
+   "count": 11,
    "warning": null,
    "error": null
   },
@@ -34,58 +34,6 @@
    "t": "See listing",
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
-   "src": "inner_west"
-  },
-  {
-   "k": "fest",
-   "n": "Palace of Dreams Guided Tours",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-14",
-   "en": 0,
-   "t": "1pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-14-12-2026/event/1300635BF48DA396",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Samara Cyn - The Detour",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-14",
-   "en": 0,
-   "t": "7:30pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/samara-cyn-the-detour/199616",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-14",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-14-12-2026/event/2500651AE17A5F39",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Rozelle Rascals Playgroup Christmas Celebrations",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-14",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/rozelle-rascals-playgroup-christmas-celebrations",
    "src": "inner_west"
   },
   {
@@ -217,6 +165,19 @@
    "x": "",
    "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-17-12-2026/event/2500651AE17B5F41",
    "src": "ticketmaster"
+  },
+  {
+   "k": "fest",
+   "n": "Rozelle Rascals Playgroup Christmas Celebrations",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2026-12-17",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/rozelle-rascals-playgroup-christmas-celebrations",
+   "src": "inner_west"
   },
   {
    "k": "music",
@@ -1023,6 +984,19 @@
    "x": "",
    "u": "https://www.ticketmaster.com.au/la-boheme-sydney-14-01-2027/event/13006531A030417C",
    "src": "ticketmaster"
+  },
+  {
+   "k": "fest",
+   "n": "Shut Up and Write!",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2027-01-14",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/shut-and-write",
+   "src": "inner_west"
   },
   {
    "k": "theatre",
@@ -2573,6 +2547,19 @@
   },
   {
    "k": "music",
+   "n": "Bill Cherry",
+   "a": "City",
+   "s": "Sydney",
+   "v": "State Theatre, Sydney",
+   "st": "2027-03-07",
+   "en": 0,
+   "t": "2pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/bill-cherry-sydney-07-03-2027/event/13006589D2ADA62E",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "HYBRID MINDS - SYDNEY",
    "a": "City",
    "s": "Sydney",
@@ -3196,6 +3183,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "music",
+   "n": "Al Bano in Concert with Special Guests",
+   "a": "City",
+   "s": "Sydney",
+   "v": "State Theatre, Sydney",
+   "st": "2027-04-03",
+   "en": 0,
+   "t": "8pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/al-bano-in-concert-with-special-sydney-03-04-2027/event/1300658A9430546C",
+   "src": "ticketmaster"
+  },
+  {
    "k": "theatre",
    "n": "Aida on Sydney Harbour",
    "a": "City",
@@ -3349,6 +3349,32 @@
    "t": "8pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-12-04-2027/event/13006582D5DECF6C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-13",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-13-04-2027/event/1300653ED61CB8F4",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Paul Simon - A Quiet Celebration",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Sydney Opera House - Concert Hall",
+   "st": "2027-04-13",
+   "en": 0,
+   "t": "8pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-13-04-2027/event/13006582D5DECF6E",
    "src": "ticketmaster"
   }
  ]

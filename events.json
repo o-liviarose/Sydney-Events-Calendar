@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T07:38:24.951043+00:00",
+ "updated": "2026-12-16T22:55:07.822641+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 248,
+   "count": 249,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 12,
+   "count": 8,
    "warning": null,
    "error": null
   },
@@ -23,71 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "fest",
-   "n": "Inclusion Festival",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-11-27",
-   "en": "2026-12-16",
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
-   "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "TWISTED TEENS (USA)",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-16",
-   "en": 0,
-   "t": "7:30pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/twisted-teens-usa-/199315",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-16",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-16-12-2026/event/2500651AE17B5F3E",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "comedy",
-   "n": "Marrickville Comedy Club at We Three",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-16",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/marrickville-comedy-club-we-three",
-   "src": "inner_west"
-  },
-  {
-   "k": "theatre",
-   "n": "Inner West Theatre Company Community Christmas Choir",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-16",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/inner-west-theatre-company-community-christmas-choir",
-   "src": "inner_west"
-  },
   {
    "k": "comedy",
    "n": "Aaron Chen - Technology",
@@ -616,7 +551,7 @@
    "v": "ivy Sydney",
    "st": "2027-01-03",
    "en": 0,
-   "t": "2pm",
+   "t": "3pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/lost-sundays-block-party-january-3-ft-ewan-mcvicar-faster-horses-riordan-anetha-benwal-supergloss-dart-helena-lauwaert-soul-mass-transit-system-more/202316",
    "src": "ticketmaster"
@@ -3275,6 +3210,19 @@
   },
   {
    "k": "music",
+   "n": "Paul van Dyk @ Ivy, Sydney",
+   "a": "City",
+   "s": "Sydney",
+   "v": "ivy Sydney",
+   "st": "2027-04-10",
+   "en": 0,
+   "t": "2pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/paul-van-dyk-ivy-sydney/203802",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "Nick Ward: Year Of The Snake",
    "a": "City",
    "s": "Sydney",
@@ -3388,6 +3336,32 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-14-04-2027/event/1300653ED63BB91D",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-15",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-15-04-2027/event/1300653ED659B92C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Diana Krall | Australia & New Zealand Tour 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "State Theatre, Sydney",
+   "st": "2027-04-15",
+   "en": 0,
+   "t": "8pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/diana-krall-australia-new-zealand-tour-sydney-15-04-2027/event/13006570DD6FCD9B",
    "src": "ticketmaster"
   }
  ]

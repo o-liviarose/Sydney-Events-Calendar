@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T12:29:00.392190+00:00",
+ "updated": "2026-12-16T07:38:24.951043+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 249,
+   "count": 248,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 11,
+   "count": 12,
    "warning": null,
    "error": null
   },
@@ -17,7 +17,7 @@
    "error": "404 Client Error: Not Found for url: https://www.northernbeaches.nsw.gov.au/things-to-do/whats/event-calendar"
   },
   "north_sydney": {
-   "count": 17,
+   "count": 18,
    "warning": null,
    "error": null
   }
@@ -35,32 +35,6 @@
    "x": "",
    "u": "https://www.innerwest.nsw.gov.au/whats-on/inclusion-festival",
    "src": "inner_west"
-  },
-  {
-   "k": "music",
-   "n": "F3MIII",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-15",
-   "en": 0,
-   "t": "7:30pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/f3miii/199090",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-15",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-15-12-2026/event/2500651AE17A5F3B",
-   "src": "ticketmaster"
   },
   {
    "k": "music",
@@ -398,6 +372,19 @@
    "t": "See listing",
    "x": "",
    "u": "https://www.northsydney.nsw.gov.au/events/event/52/rotary-crows-nest-market",
+   "src": "north_sydney"
+  },
+  {
+   "k": "fest",
+   "n": "Carols in the Domain",
+   "a": "North Shore",
+   "s": "North Sydney",
+   "v": "See listing",
+   "st": "2026-12-19",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.northsydney.nsw.gov.au/events/event/1862/carols-in-the-domain",
    "src": "north_sydney"
   },
   {
@@ -1101,6 +1088,19 @@
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/one-hit-gustavo-ft-tobiahs/200369",
    "src": "ticketmaster"
+  },
+  {
+   "k": "fest",
+   "n": "BestieFest: Mermaid Edition",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2027-01-16",
+   "en": "2027-01-17",
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/bestiefest-mermaid-edition",
+   "src": "inner_west"
   },
   {
    "k": "market",
@@ -3375,6 +3375,19 @@
    "t": "8pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-13-04-2027/event/13006582D5DECF6E",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-14",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-14-04-2027/event/1300653ED63BB91D",
    "src": "ticketmaster"
   }
  ]

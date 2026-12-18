@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T20:19:02.206483+00:00",
+ "updated": "2026-12-18T20:20:11.795590+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 260,
+   "count": 256,
    "warning": null,
    "error": null
   },
@@ -17,116 +17,12 @@
    "error": "404 Client Error: Not Found for url: https://www.northernbeaches.nsw.gov.au/things-to-do/whats/event-calendar"
   },
   "north_sydney": {
-   "count": 18,
+   "count": 17,
    "warning": null,
    "error": null
   }
  },
  "events": [
-  {
-   "k": "music",
-   "n": "#beenwasted",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Oxford Art Factory",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "7pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/-beenwasted/202520",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Hard-Ons Xmas Shows (3-piece)",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Lansdowne Hotel",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "8pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/hard-ons-xmas-shows-3-piece-/201997",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Chinese Laundry Invites FUGITIVE TAKEOVER + FUSCHIA FUSCHIA & FRIENDS",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Chinese Laundry",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-fugitive-takeover-fuschia-fuschia-friends/202644",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Chaos In The CBD [All Night Long] - In Dust We Trust",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Plaza Hotel Sydney",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chaos-in-the-cbd-all-night-long-in-dust-we-trust/201234",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "FRI 18 DEC - INT GUEST DJ TERRY @ WAO SUPERCLUB",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "9:30pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/fri-18-dec-int-guest-dj-terry-wao-superclub/202813",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-18-12-2026/event/2500651AE17C5F45",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "World Movies Screening: Driving Madeleine",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/1809/world-movies-screening-driving-madeleine",
-   "src": "north_sydney"
-  },
-  {
-   "k": "food",
-   "n": "Twilight Food Fair",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-18",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/830/twilight-food-fair",
-   "src": "north_sydney"
-  },
   {
    "k": "theatre",
    "n": "THE CHRISTMAS SPECTACULAR",
@@ -570,19 +466,6 @@
    "src": "ticketmaster"
   },
   {
-   "k": "fest",
-   "n": "Palace of Dreams Guided Tours",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2027-01-08",
-   "en": 0,
-   "t": "10am",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-08-01-2027/event/13006563976971B3",
-   "src": "ticketmaster"
-  },
-  {
    "k": "theatre",
    "n": "The Wind in the Willows",
    "a": "City",
@@ -620,6 +503,19 @@
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-dj-zinc-uk-/202299",
    "src": "ticketmaster"
+  },
+  {
+   "k": "food",
+   "n": "Twilight Food Fair",
+   "a": "North Shore",
+   "s": "North Sydney",
+   "v": "See listing",
+   "st": "2027-01-08",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.northsydney.nsw.gov.au/events/event/830/twilight-food-fair",
+   "src": "north_sydney"
   },
   {
    "k": "theatre",
@@ -1624,6 +1520,19 @@
   },
   {
    "k": "music",
+   "n": "Olivia C. Dacal. Take A Video Tour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Lansdowne Hotel",
+   "st": "2027-02-06",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/olivia-c-dacal-take-a-video-tour/203511",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "Starjunk 95",
    "a": "City",
    "s": "Sydney",
@@ -2101,6 +2010,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/the-magic-flute-sydney-20-02-2027/event/13006531B1BC5936",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Chinese Laundry | SATURDAY 20 FEB 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-02-20",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-20-feb-2027/203875",
    "src": "ticketmaster"
   },
   {
@@ -3440,6 +3362,32 @@
    "t": "8pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/diana-krall-australia-new-zealand-tour-sydney-16-04-2027/event/1300657183517F05",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-17",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-17-04-2027/event/1300653ED47DB78C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "James Reyne",
+   "a": "City",
+   "s": "Sydney",
+   "v": "State Theatre, Sydney",
+   "st": "2027-04-17",
+   "en": 0,
+   "t": "8pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/james-reyne-sydney-17-04-2027/event/130065797CF02B27",
    "src": "ticketmaster"
   }
  ]

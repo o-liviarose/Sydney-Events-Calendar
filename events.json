@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T19:31:37.795208+00:00",
+ "updated": "2026-12-20T19:48:50.620684+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 251,
+   "count": 247,
    "warning": null,
    "error": null
   },
   "inner_west": {
-   "count": 8,
+   "count": 9,
    "warning": null,
    "error": null
   },
@@ -23,45 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "theatre",
-   "n": "THE CHRISTMAS SPECTACULAR",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-20",
-   "en": 0,
-   "t": "2pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/the-christmas-spectacular-sydney-20-12-2026/event/13006505E7A163AB",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-20",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-20-12-2026/event/2500651AE17C5F4A",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Palace of Dreams Guided Tours",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-21",
-   "en": 0,
-   "t": "10am",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-21-12-2026/event/1300635BF0BB9FC7",
-   "src": "ticketmaster"
-  },
   {
    "k": "fest",
    "n": "Wundrful World Of Christmas",
@@ -100,6 +61,19 @@
    "x": "",
    "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-22-12-2026/event/2500651AE17D5F4E",
    "src": "ticketmaster"
+  },
+  {
+   "k": "fest",
+   "n": "Santa and the Santa Fairy are coming to Marrickville",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2026-12-22",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/santa-and-santa-fairy-are-coming-marrickville",
+   "src": "inner_west"
   },
   {
    "k": "fest",

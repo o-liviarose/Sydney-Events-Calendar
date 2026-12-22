@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:51:25.841730+00:00",
+ "updated": "2026-12-22T21:15:15.714876+00:00",
  "sources": {
   "ticketmaster": {
    "count": 249,
@@ -7,7 +7,7 @@
    "error": null
   },
   "inner_west": {
-   "count": 9,
+   "count": 8,
    "warning": null,
    "error": null
   },
@@ -23,58 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "fest",
-   "n": "Palace of Dreams Guided Tours",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-22",
-   "en": 0,
-   "t": "1pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-22-12-2026/event/1300635BF48DA3A2",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-22",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-22-12-2026/event/2500651AE17D5F4E",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Santa and the Santa Fairy are coming to Marrickville",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-22",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/santa-and-santa-fairy-are-coming-marrickville",
-   "src": "inner_west"
-  },
-  {
-   "k": "fest",
-   "n": "Midjuburi EOY Chirstmas Party",
-   "a": "Inner West",
-   "s": "Inner West",
-   "v": "See listing",
-   "st": "2026-12-22",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.innerwest.nsw.gov.au/whats-on/midjuburi-eoy-chirstmas-party",
-   "src": "inner_west"
-  },
   {
    "k": "fest",
    "n": "Wundrful World Of Christmas",
@@ -1465,6 +1413,19 @@
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/don-t-f-k-with-disco/201632",
    "src": "ticketmaster"
+  },
+  {
+   "k": "food",
+   "n": "Ashfield Lunar New Year Celebrations",
+   "a": "Inner West",
+   "s": "Inner West",
+   "v": "See listing",
+   "st": "2027-02-07",
+   "en": 0,
+   "t": "See listing",
+   "x": "",
+   "u": "https://www.innerwest.nsw.gov.au/whats-on/ashfield-lunar-new-year-celebrations",
+   "src": "inner_west"
   },
   {
    "k": "fest",
@@ -3297,6 +3258,32 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-20-04-2027/event/1300653ED67DB9B8",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-21",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-21-04-2027/event/1300653ED691B9CE",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "THE DELINES (USA)",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Oxford Art Factory",
+   "st": "2027-04-21",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/the-delines-usa-/200986",
    "src": "ticketmaster"
   }
  ]

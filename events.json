@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T21:15:15.714876+00:00",
+ "updated": "2026-12-23T21:05:38.317048+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 249,
+   "count": 254,
    "warning": null,
    "error": null
   },
@@ -23,19 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-23",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-23-12-2026/event/2500651AE17D5F52",
-   "src": "ticketmaster"
-  },
   {
    "k": "music",
    "n": "ivy Thursdays XMAS EVE ",
@@ -73,6 +60,19 @@
    "t": "8:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/2026-sydney-comedy-revue-sydney-29-12-2026/event/130064F4C4B7472C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "ivy Thursdays NYE Extravaganza",
+   "a": "City",
+   "s": "Sydney",
+   "v": "ivy Sydney",
+   "st": "2026-12-31",
+   "en": 0,
+   "t": "10pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-nye-extravaganza/203323",
    "src": "ticketmaster"
   },
   {
@@ -242,6 +242,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/la-boheme-sydney-07-01-2027/event/130065319C013AA4",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "ivy Thursdays - 7th January",
+   "a": "City",
+   "s": "Sydney",
+   "v": "ivy Sydney",
+   "st": "2027-01-07",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-7th-january/203976",
    "src": "ticketmaster"
   },
   {
@@ -476,6 +489,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/la-boheme-sydney-14-01-2027/event/13006531A030417C",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "ivy Thursdays - 14th January",
+   "a": "City",
+   "s": "Sydney",
+   "v": "ivy Sydney",
+   "st": "2027-01-14",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-14th-january/203978",
    "src": "ticketmaster"
   },
   {
@@ -778,6 +804,19 @@
    "src": "ticketmaster"
   },
   {
+   "k": "music",
+   "n": "ivy Thursdays - 21st January",
+   "a": "City",
+   "s": "Sydney",
+   "v": "ivy Sydney",
+   "st": "2027-01-21",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-21st-january/203979",
+   "src": "ticketmaster"
+  },
+  {
    "k": "theatre",
    "n": "Musical Mayhem: Kids Show (2-10 years)",
    "a": "North Shore",
@@ -1035,6 +1074,19 @@
    "t": "8pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/joe-jackson-australian-nz-tour-sydney-28-01-2027/event/130064DDAC543538",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "ivy Thursdays - 28th January",
+   "a": "City",
+   "s": "Sydney",
+   "v": "ivy Sydney",
+   "st": "2027-01-28",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-28th-january/203980",
    "src": "ticketmaster"
   },
   {
@@ -3284,6 +3336,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/the-delines-usa-/200986",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-22",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-22-04-2027/event/1300653ED6ABB9E3",
    "src": "ticketmaster"
   }
  ]

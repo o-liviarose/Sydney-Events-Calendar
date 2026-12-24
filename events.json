@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T21:05:38.317048+00:00",
+ "updated": "2026-12-24T21:02:26.371760+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 254,
+   "count": 253,
    "warning": null,
    "error": null
   },
@@ -23,32 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "music",
-   "n": "ivy Thursdays XMAS EVE ",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-24",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-xmas-eve/202695",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "Wundrful World Of Christmas",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Wundr Store",
-   "st": "2026-12-24",
-   "en": 0,
-   "t": "Times on listing",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-24-12-2026/event/2500651AE17E5F56",
-   "src": "ticketmaster"
-  },
   {
    "k": "comedy",
    "n": "2026 Sydney Comedy Revue",
@@ -3349,6 +3323,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-22-04-2027/event/1300653ED6ABB9E3",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-23",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-23-04-2027/event/1300653EDF6DC222",
    "src": "ticketmaster"
   }
  ]

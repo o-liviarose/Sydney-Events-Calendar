@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T21:02:26.371760+00:00",
+ "updated": "2026-12-25T21:07:55.940519+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 253,
+   "count": 255,
    "warning": null,
    "error": null
   },
@@ -3336,6 +3336,32 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-23-04-2027/event/1300653EDF6DC222",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Mr Cutts Australia Tour ",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Oxford Art Factory",
+   "st": "2027-04-24",
+   "en": 0,
+   "t": "7pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/mr-cutts-australia-tour/202642",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-24",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-24-04-2027/event/1300653ED494B799",
    "src": "ticketmaster"
   }
  ]

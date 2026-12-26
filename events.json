@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T21:07:55.940519+00:00",
+ "updated": "2026-12-26T19:57:16.480813+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 255,
+   "count": 257,
    "warning": null,
    "error": null
   },
@@ -77,15 +77,15 @@
   },
   {
    "k": "music",
-   "n": "FRI 01 JAN - NYD ft. COLIN HENNERZ @ WAO SUPERCLUB",
+   "n": "Field Day After Party ft DIPLO",
    "a": "City",
    "s": "Sydney",
    "v": "ivy Sydney",
    "st": "2027-01-01",
    "en": 0,
-   "t": "9:30pm",
+   "t": "9pm",
    "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/fri-01-jan-nyd-ft-colin-hennerz-wao-superclub/203633",
+   "u": "https://www.moshtix.com.au/v2/event/field-day-after-party-ft-diplo/203970",
    "src": "ticketmaster"
   },
   {
@@ -3362,6 +3362,32 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-24-04-2027/event/1300653ED494B799",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Mr Cutts Australia Tour [SECOND SHOW]",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Oxford Art Factory",
+   "st": "2027-04-25",
+   "en": 0,
+   "t": "6pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/mr-cutts-australia-tour-second-show-/202684",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "theatre",
+   "n": "Aida on Sydney Harbour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Mrs Macquaries Point",
+   "st": "2027-04-25",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-25-04-2027/event/1300653ED511B805",
    "src": "ticketmaster"
   }
  ]

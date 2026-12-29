@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T00:28:12.567745+00:00",
+ "updated": "2026-12-29T22:01:05.420903+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 264,
+   "count": 263,
    "warning": null,
    "error": null
   },
@@ -23,19 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "comedy",
-   "n": "2026 Sydney Comedy Revue",
-   "a": "City",
-   "s": "Sydney",
-   "v": "State Theatre, Sydney",
-   "st": "2026-12-29",
-   "en": 0,
-   "t": "8:30pm",
-   "x": "",
-   "u": "https://www.ticketmaster.com.au/2026-sydney-comedy-revue-sydney-29-12-2026/event/130064F4C4B7472C",
-   "src": "ticketmaster"
-  },
   {
    "k": "music",
    "n": "ivy Thursdays NYE Extravaganza",
@@ -103,7 +90,7 @@
   },
   {
    "k": "music",
-   "n": "Chinese Laundry Invites IVY LAB [FAREWELL TOUR]",
+   "n": "Chinese Laundry Invites IVY LAB [FAREWELL TOUR] + BADDIIBASS TAKEOVER FT. JAIDA-ROSE",
    "a": "City",
    "s": "Sydney",
    "v": "Chinese Laundry",
@@ -111,7 +98,7 @@
    "en": 0,
    "t": "9pm",
    "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-ivy-lab-farewell-tour-/202298",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-ivy-lab-farewell-tour-baddiibass-takeover-ft-jaida-rose/202298",
    "src": "ticketmaster"
   },
   {

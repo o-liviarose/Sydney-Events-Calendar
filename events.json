@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T20:23:24.277253+00:00",
+ "updated": "2026-12-29T00:28:12.567745+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 257,
+   "count": 264,
    "warning": null,
    "error": null
   },
@@ -324,6 +324,19 @@
   },
   {
    "k": "music",
+   "n": "Chinese Laundry | SATURDAY 09 JAN 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-09",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-09-jan-2027/204025",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "Soichi Terada [JP/LIVE] and System Olympia [UK/LIVE]",
    "a": "City",
    "s": "Sydney",
@@ -532,6 +545,19 @@
   },
   {
    "k": "music",
+   "n": "Chinese Laundry | FRIDAY 15 JAN 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-15",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-friday-15-jan-2027/204031",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "FRI 15 JAN - WAO SUPERCLUB @ IVY",
    "a": "City",
    "s": "Sydney",
@@ -593,6 +619,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/la-boheme-sydney-16-01-2027/event/13006531A04C418D",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Chinese Laundry | SATURDAY 16 JAN 2027 ",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-16",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-16-jan-2027/204033",
    "src": "ticketmaster"
   },
   {
@@ -844,6 +883,19 @@
   },
   {
    "k": "music",
+   "n": "Chinese Laundry | FRIDAY 22 JAN 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-22",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-friday-22-jan-2027/204032",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "DANIEL ALLAN \u2014 AUSTRALIAN TOUR 2027",
    "a": "City",
    "s": "Sydney",
@@ -918,6 +970,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/the-magic-flute-sydney-23-01-2027/event/13006531B1B8588B",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Chinese Laundry | SATURDAY 23 JAN 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-23",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-23-jan-2027/204034",
    "src": "ticketmaster"
   },
   {
@@ -1078,6 +1143,19 @@
   },
   {
    "k": "music",
+   "n": "Chinese Laundry | FRIDAY 29 JAN 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-29",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-friday-29-jan-2027/204035",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
    "n": "FRI 29 JAN - WAO SUPERCLUB @ IVY",
    "a": "City",
    "s": "Sydney",
@@ -1152,6 +1230,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/charli-lucas/203285",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Chinese Laundry | SATURDAY 30 JAN 2027",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Chinese Laundry",
+   "st": "2027-01-30",
+   "en": 0,
+   "t": "9pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-30-jan-2027/204036",
    "src": "ticketmaster"
   },
   {

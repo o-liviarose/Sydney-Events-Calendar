@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T22:01:05.420903+00:00",
+ "updated": "2026-12-30T23:59:04.229356+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 263,
+   "count": 264,
    "warning": null,
    "error": null
   },
@@ -311,7 +311,7 @@
   },
   {
    "k": "music",
-   "n": "Chinese Laundry | SATURDAY 09 JAN 2027",
+   "n": "Chinese Laundry Invites MELLA DEE",
    "a": "City",
    "s": "Sydney",
    "v": "Chinese Laundry",
@@ -319,7 +319,7 @@
    "en": 0,
    "t": "9pm",
    "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-09-jan-2027/204025",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-mella-dee/204025",
    "src": "ticketmaster"
   },
   {
@@ -528,6 +528,19 @@
    "t": "7pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/matt-mathews-not-what-i-ordered-sydney-15-01-2027/event/130064AF96A94732",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "IRAH (UK) [Chase & Status] | Sydney Cadman Boat Party",
+   "a": "City",
+   "s": "Sydney",
+   "v": "King Street Wharf",
+   "st": "2027-01-15",
+   "en": 0,
+   "t": "7pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/irah-uk-chase-status-sydney-cadman-boat-party/203926",
    "src": "ticketmaster"
   },
   {
@@ -1221,7 +1234,7 @@
   },
   {
    "k": "music",
-   "n": "Chinese Laundry | SATURDAY 30 JAN 2027",
+   "n": "Chinese Laundry Invites JOSH BUTLER [3 HOUR SET]",
    "a": "City",
    "s": "Sydney",
    "v": "Chinese Laundry",
@@ -1229,7 +1242,7 @@
    "en": 0,
    "t": "9pm",
    "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-30-jan-2027/204036",
+   "u": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-josh-butler-3-hour-set-/204036",
    "src": "ticketmaster"
   },
   {
@@ -2179,19 +2192,6 @@
    "t": "7pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/monsieur-camemberts-cohen-noir-sydney-27-02-2027/event/13006556E811D2F0",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "FASTER PUSSYCAT & GILBY CLARKE SUNSET STRIP OZ ROCK TOUR",
-   "a": "City",
-   "s": "Sydney",
-   "v": "Metro Theatre",
-   "st": "2027-02-27",
-   "en": 0,
-   "t": "7pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/faster-pussycat-gilby-clarke-sunset-strip-oz-rock-tour/203026",
    "src": "ticketmaster"
   },
   {
@@ -3466,6 +3466,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-25-04-2027/event/1300653ED511B805",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Maddie Zahm 'Everything All The Time' Australian Tour",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Oxford Art Factory",
+   "st": "2027-04-29",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/maddie-zahm-everything-all-the-time-australian-tour/202834",
    "src": "ticketmaster"
   }
  ]

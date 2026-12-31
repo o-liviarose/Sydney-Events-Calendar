@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:59:04.229356+00:00",
+ "updated": "2026-12-31T21:43:34.219305+00:00",
  "sources": {
   "ticketmaster": {
    "count": 264,
@@ -17,38 +17,12 @@
    "error": "404 Client Error: Not Found for url: https://www.northernbeaches.nsw.gov.au/things-to-do/whats/event-calendar"
   },
   "north_sydney": {
-   "count": 15,
+   "count": 14,
    "warning": null,
    "error": null
   }
  },
  "events": [
-  {
-   "k": "music",
-   "n": "ivy Thursdays NYE Extravaganza",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2026-12-31",
-   "en": 0,
-   "t": "10pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/ivy-thursdays-nye-extravaganza/203323",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "fest",
-   "n": "North Sydney NYE Pool Party",
-   "a": "North Shore",
-   "s": "North Sydney",
-   "v": "See listing",
-   "st": "2026-12-31",
-   "en": 0,
-   "t": "See listing",
-   "x": "",
-   "u": "https://www.northsydney.nsw.gov.au/events/event/1808/north-sydney-nye-pool-party",
-   "src": "north_sydney"
-  },
   {
    "k": "music",
    "n": "Field Day 2027",
@@ -3479,6 +3453,19 @@
    "t": "7:30pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/maddie-zahm-everything-all-the-time-australian-tour/202834",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Talib Kweli (USA)",
+   "a": "City",
+   "s": "Sydney",
+   "v": "Oxford Art Factory",
+   "st": "2027-04-30",
+   "en": 0,
+   "t": "7pm",
+   "x": "",
+   "u": "https://www.moshtix.com.au/v2/event/talib-kweli-usa-/198926",
    "src": "ticketmaster"
   }
  ]

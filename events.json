@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T21:43:34.219305+00:00",
+ "updated": "2027-01-01T21:58:38.326292+00:00",
  "sources": {
   "ticketmaster": {
-   "count": 264,
+   "count": 263,
    "warning": null,
    "error": null
   },
@@ -23,32 +23,6 @@
   }
  },
  "events": [
-  {
-   "k": "music",
-   "n": "Field Day 2027",
-   "a": "City",
-   "s": "Sydney",
-   "v": "The Domain",
-   "st": "2027-01-01",
-   "en": 0,
-   "t": "12pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/field-day-2027/199201",
-   "src": "ticketmaster"
-  },
-  {
-   "k": "music",
-   "n": "Field Day After Party ft DIPLO",
-   "a": "City",
-   "s": "Sydney",
-   "v": "ivy Sydney",
-   "st": "2027-01-01",
-   "en": 0,
-   "t": "9pm",
-   "x": "",
-   "u": "https://www.moshtix.com.au/v2/event/field-day-after-party-ft-diplo/203970",
-   "src": "ticketmaster"
-  },
   {
    "k": "theatre",
    "n": "La Boheme",
@@ -3466,6 +3440,19 @@
    "t": "7pm",
    "x": "",
    "u": "https://www.moshtix.com.au/v2/event/talib-kweli-usa-/198926",
+   "src": "ticketmaster"
+  },
+  {
+   "k": "music",
+   "n": "Chocolate Starfish - Bat Out of Hell",
+   "a": "City",
+   "s": "Sydney",
+   "v": "State Theatre, Sydney",
+   "st": "2027-05-01",
+   "en": 0,
+   "t": "7:30pm",
+   "x": "",
+   "u": "https://www.ticketmaster.com.au/chocolate-starfish-bat-out-of-hell-sydney-01-05-2027/event/130065559D4546E0",
    "src": "ticketmaster"
   }
  ]
